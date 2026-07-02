@@ -22,33 +22,43 @@
 
 ## 当前统计
 
-更新时间：2026-06-28
+更新时间：2026-07-02
 
-当前共记录 21 个客户端类型，合计 4792 个 IP。
+当前共记录 31 个客户端类型，合计 12087 个 IP。
 
 | 客户端名称 | IP 数量 |
 |---|---|
-| XunLei 0019 | 383 |
-| Xunlei 0.0.1.8 | 77 |
-| Gopeed bt-exp-23b3990 | 513 |
-| -XL0012- | 17 |
-| Gopeed bt-exp-2ca2a86-memory-refresh-js10 | 3390 |
-|   (anacrolix/torrent unknown) | 47 |
-| Xfplay 9.9.9.9 | 2 |
-| Deluge 1.1.1 | 1 |
-| coc_coc_browser/154.0.0 | 3 |
-| qBittorrent/4.6.7 | 339 |
-| github.com/darkdeathoriginal/gotorrent v0.0.0-20260627104005-73995deb9e5c (anacrolix/torrent v1.58.1) | 1 |
+| Gopeed bt-exp-2ca2a86-memory-refresh-js10 | 8518 |
+| XunLei 0019 | 1243 |
+| Gopeed bt-exp-23b3990 | 1101 |
+| qBittorrent/4.6.7 | 776 |
+| Xunlei 0.0.1.8 | 310 |
+|   (anacrolix/torrent unknown) | 49 |
+| -XL0012- | 44 |
+| Xfplay 9.9.9.9 | 7 |
+| coc_coc_browser/154.0.0 | 6 |
+| Unknown [K2PXp8bZTiWYr20Nus7x] | 6 |
+| Unknown [5XhAaOZjx2pkojRXIMsy] | 4 |
 | Xunlei 0.0.1.2 | 3 |
+| github.com/webtor-io/torrent-web-seeder (devel) (anacrolix/torrent v1.60.1-0.20250925080637-414bd5781457) | 2 |
+| Deluge 1.1.1 | 1 |
+| github.com/darkdeathoriginal/gotorrent v0.0.0-20260627104005-73995deb9e5c (anacrolix/torrent v1.58.1) | 1 |
 | Unknown [CjsGwJITeNUTMzk6YPWt] | 1 |
 | qBittorrent/5.1.4 | 1 |
 | github.com/GopeedLab/gopeed (devel) (anacrolix/torrent unknown) | 1 |
 | libtorrent/1.2.2.0 | 1 |
 | qBittorrent Enhanced/4.5.5.10 | 1 |
-| Unknown [K2PXp8bZTiWYr20Nus7x] | 5 |
 | libtorrent/1.2.18.0 | 1 |
 | qBittorrent/4.2.5 | 1 |
-| Unknown [5XhAaOZjx2pkojRXIMsy] | 4 |
+| Unknown [uTwdSciOkB242Lkd90HB] | 1 |
+| Unknown [60koNhlaCCmDOHDwFrRC] | 1 |
+| github.com/parsget/torrent-crawler (devel) (anacrolix/torrent v1.61.0) | 1 |
+| Unknown [z..-..Q.fQ....+..cl'] | 1 |
+| Unknown [moWTNZ9NBCkZPM9RXw1y] | 1 |
+| Xfplay Android 6.5.0.0 | 1 |
+| Tribler/7.11.0/e39ec78f55aff60432b4dbd2e5e3d3e751c10390 | 1 |
+| Unknown [WzUAKgiWIpIDoJPiPF2e] | 1 |
+| Unknown [rPyOmnoAQhikYTEPXwUS] | 1 |
 
 ## 拦截逻辑
 
