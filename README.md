@@ -22,29 +22,29 @@
 
 ## 当前统计
 
-更新时间：2026-07-16
+更新时间：2026-07-23
 
-当前共记录 48 个客户端类型，合计 29995 个 IP。
+当前共记录 48 个客户端类型，合计 33281 个 IP。
 
 | 客户端名称 | IP 数量 |
 |---|---|
-| Gopeed bt-exp-2ca2a86-memory-refresh-js10 | 17787 |
-| XunLei 0019 | 5829 |
-| Gopeed bt-exp-23b3990 | 2760 |
-| qBittorrent/4.6.7 | 1724 |
-| Xunlei 0.0.1.8 | 1449 |
-|   (anacrolix/torrent unknown) | 169 |
-| -XL0012- | 157 |
-| coc_coc_browser/154.0.0 | 33 |
-| Xfplay 9.9.9.9 | 30 |
+| Gopeed bt-exp-2ca2a86-memory-refresh-js10 | 18709 |
+| XunLei 0019 | 7623 |
+| Gopeed bt-exp-23b3990 | 2900 |
+| qBittorrent/4.6.7 | 1808 |
+| Xunlei 0.0.1.8 | 1723 |
+|   (anacrolix/torrent unknown) | 195 |
+| -XL0012- | 189 |
+| Xfplay 9.9.9.9 | 38 |
+| coc_coc_browser/154.0.0 | 35 |
 | Unknown [K2PXp8bZTiWYr20Nus7x] | 6 |
+| coc_coc_browser/155.0.0 | 5 |
 | Unknown [5XhAaOZjx2pkojRXIMsy] | 4 |
 | Xunlei 0.0.1.2 | 3 |
+| Xfplay Android 6.5.0.0 | 3 |
 | github.com/webtor-io/torrent-web-seeder (devel) (anacrolix/torrent v1.60.1-0.20250925080637-414bd5781457) | 3 |
 | Unknown [AgkMweNsRDlQ6ggK2cZp] | 3 |
 | Unknown [fFBUxXzWserPCyUJeAh0] | 3 |
-| Xfplay Android 6.5.0.0 | 2 |
-| coc_coc_browser/155.0.0 | 2 |
 | Deluge 1.1.1 | 1 |
 | github.com/darkdeathoriginal/gotorrent v0.0.0-20260627104005-73995deb9e5c (anacrolix/torrent v1.58.1) | 1 |
 | Unknown [CjsGwJITeNUTMzk6YPWt] | 1 |
